@@ -36,7 +36,7 @@
 * **$queue** - List the songs in queue.
 * **$skip** - Skip the current playing song.
 * **$stop** - The bot leaves the voice channel.
-* **$volume [Number]** - Set bot volume in the voice channel, you must type a number betweem 0-200.
+* **$volume [Number]** - Set bot volume in the voice channel, you must type a number between 0-200.
 * **$ytsearch [SongName]** hit enter then type a **number** - Search for a song on youtube, then type a number between 1-20 (or less).
 
 ## Random stuff
