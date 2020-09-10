@@ -1,17 +1,17 @@
 ## Admin
 
-* **$addrole [user] [role]** - Add a role to an user on your server, in order to assign a role the bot role must be above the others.
-* **$ban [user] [reason]** - Ban an user from the server.
+* **$addrole [user] [role]** - Add a role to a user on your server, in order to assign a role the bot role must be above the others.
+* **$ban [user] [reason]** - Ban a user from the server.
 * **$deletemsg [number]** - Delete an amount of messages, the number must be between 2 and 100.
-* **$kick [user] [reason]** - Kick an user from the server.
-* **$mute [user] [ms]** - Mute an user for a specific amount of time, you have to create a new role called mute to make the command work.
-* **$removerole [user] [role]** - Remove a role of an user.
+* **$kick [user] [reason]** - Kick a user from the server.
+* **$mute [user] [ms]** - Mute a user for a specific amount of time, you have to create a new role called mute to make the command work.
+* **$removerole [user] [role]** - Remove a role of a user.
 * **$setbotname [name]** - Set a name for the bot.
 * **$setbotstatus [status]** - Set bot status.
 
 ## Games
 
-* **$csgo [MySteamID]** - Get csgo stats for an user given by STEAMID64.
+* **$csgo [MySteamID]** - Get csgo stats for a user given by STEAMID64.
 * **$csgofloat [inspect Url]** - Get informations about a skin or a weapon.
 * **$lolcprot** - Display the current champion rotation in EU West.
 * **$loltopfive [SummonerID]** - Display the top 5 played champions of a summoner, based on the SummonerID. You can find your SummonerID at http://www.lolking.net/
