@@ -1,6 +1,6 @@
 ## Admin
 
-* **$addrole [user] [role]** - Add a role to a user on your server, in order to assign a role the bot role must be above the others.
+* **$addrole [user] [role]** - Add a role to a user on your server, in order to assign a role the bot role must be above the other.
 * **$ban [user] [reason]** - Ban a user from the server.
 * **$deletemsg [number]** - Delete an amount of messages, the number must be between 2 and 100.
 * **$kick [user] [reason]** - Kick a user from the server.
