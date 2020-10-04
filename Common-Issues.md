@@ -1,8 +1,7 @@
 Before posting any issue, you need to follow one of these rules or the issue **will be considered invalid and will be closed**:
 
-* if you found a bug, describe what kind of bug you found and if possible, attach some screens to the comment with some examples;
-* if you propose a solution to fix buggy code, open a pull request so I can see the complete code and approve the solution. If you do not open a pull request the solution will not be considered;
-* if you clone this repo and you change the code and it's not working as it should (because you made some changes which are not working with the current code on Github), do not open an issue where you ask me to correct the code. [See this is issue as an example](https://github.com/Cramenorn/RaptorSA/issues/15);
+* if you found a bug, describe what kind of bug you found and if possible, attach some screens to the comment with some examples and tests;
+* if you propose a solution to fix buggy code, open a pull request so I can see the complete code and approve the solution. I also need to know why you are making a particular change and why it is better than the current solution in the code. If you do not open a pull request the solution will not be considered;
 * do not open an issue about a simple question when you can google it and find the answer in a matter of seconds. For example [What is CX ?](https://github.com/Cramenorn/RaptorSA/issues/2);
 
 Here are some common issues and workarounds:
