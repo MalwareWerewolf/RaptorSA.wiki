@@ -26,7 +26,7 @@ At this point you can use **docker** or install manually the **tools**.
 * Then type `npm install` to get the needed packages for the bot.
 * Check if **ytdl-core** is updated with the following command `npm outdated`, if the current version is not updated to the latest, type `npm update ytdl-core` and update the package.json file.
 * Edit json files in jsonFiles folder, you need a discord bot **Token** and various **Api Keys** to get the bot work.
-* Launch the `index.js` file.
+* Launch the `index.js` file inside the **src** folder.
 
 ### Docker
 
