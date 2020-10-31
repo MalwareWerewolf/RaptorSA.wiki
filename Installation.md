@@ -1,6 +1,6 @@
 ## To do
 
-Make a config.json file in the jsonFiles directory of the project and add:
+Make a **config.json** file in the path **src/jsonFiles** and add:
 
 ```json
 {
