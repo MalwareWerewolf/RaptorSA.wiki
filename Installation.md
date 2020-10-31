@@ -1,6 +1,6 @@
 ## To do
 
-Make a **config.json** file in the path **src/jsonFiles** and add:
+Make a **config.json** file in the **config** folder and add:
 
 ```json
 {
